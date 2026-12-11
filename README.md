@@ -1,4 +1,4 @@
-ist-v2.3-95BF47?style=for-the-badge)](https://shopify.github.io/flash-list/)
+47?style=for-the-badge)](https://shopify.github.io/flash-list/)
 [![Zustand](https://img.shields.io/badge/Zustand-v5-4338CA?style=for-the-badge)](https://github.com/pmndrs/zustand)
 [![Tests](https://img.shields.io/badge/Tests-Passing_100%25-10B981?sty
 
