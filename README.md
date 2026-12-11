@@ -1,4 +1,4 @@
-the-badge)](https://github.com/pmndrs/zustand)
+tps://github.com/pmndrs/zustand)
 [![Tests](https://img.shields.io/badge/Tests-Passing_100%25-10B981?sty
 
 ## 🏛️ System Architecture
