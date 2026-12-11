@@ -3,7 +3,7 @@ ist-v2.3-95BF47?style=for-the-badge)](https://shopify.github.io/flash-list/)
 [![Tests](https://img.shields.io/badge/Tests-Passing_100%25-10B981?sty
 
 ## 🏛️ System Architecture
-PulseFeed is engineeredl-worldmory, and telemetry challenges encountered by high-scale mobile feed teams at **Meta (Instagram/FB Feed)**, **Byte
+PulseFeed is engineeredl-woretry challenges encountered by high-scale mobile feed teams at **Meta (Instagram/FB Feed)**, **Byte
 │                        PulseFeed Client Engine                         │
 ├────────────────────────────────────────────────────────────────────────┤
 │                                                                        │
