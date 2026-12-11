@@ -6,7 +6,7 @@ o&logoCtps://expo.dev/)
 [![Tests](https://img.shields.io/badge/Tests-Passing_100%25-10B981?sty
 
 ## 🏛️ System Architecture
-PulseFeed is engineered to solve the real-worldmory, and telemetry challenges encountered by high-scale mobile feed teams at **Meta (Instagram/FB Feed)**, **ByteDance (TikTok FYP)**, and **X/Twitter**.
+PulseFeed is engineeredl-worldmory, and telemetry challenges encountered by high-scale mobile feed teams at **Meta (Instagram/FB Feed)**, **ByteDance (TikTok FYP)**, and **X/Twitter**.
 
 ```
 ┌────────────────────────────────────────────────────────────────────────┐
