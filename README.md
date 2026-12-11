@@ -1,5 +1,4 @@
-               │ scroll velocity (Δy/Δt) │
-│          │                                   ▼                         │
+       ▼                         │
 │  [ On-Device Edge Re-Ranking ]       [ Predictive Image Prefetcher ]   │
 │    • Real-time topic affinity          • Dynamic lookahead win│    • Explainable match badges          • Bounded LRU cache (80 items)  │
 │          ▲                        │
