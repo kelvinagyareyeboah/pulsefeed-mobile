@@ -1,5 +1,4 @@
-e
-PulseFeed is engineeredl-woretry challenges encountere mobile feed teams at **Meta (
+is engineeredl-woretry challenges encountere mobile feed teams at **Meta (
 │                                                                        │
 │  [ UI Layer: 120 FPS FlashList v2 + Aspect-Rat
 │          │ re-ranked feed                    │ scroll velocity (Δy/Δt) │
