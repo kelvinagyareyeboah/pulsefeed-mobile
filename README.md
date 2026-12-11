@@ -1,6 +1,4 @@
-│
-│          ▲                        │
-│  [ Multi-Source Ingestion Pipeline ] [ Viewport Telemetry Engine ]     │
+│Ingestion Pipeline ] [ Viewport Telemetry Engine ]     │
 │    • Live Hacker News (Algolia API)    • ≥50% visible view
 │    • Live Dev.to Public API            • Qualified dwell (≥1.0s)       │
 │    • SWR (Stale-While-Revalidate)      • Batched Beacon Outbox Worker  │
