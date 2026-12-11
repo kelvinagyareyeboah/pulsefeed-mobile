@@ -1,4 +1,4 @@
-://img.shields.io/badge/Tests-Passing_100%25-10B981?sty
+/badge/Tests-Passing_100%25-10B981?sty
 
 ## 🏛️ System Architecture
 PulseFeed is engineeredl-woretry challenges encountere mobile feed teams at **Meta (
