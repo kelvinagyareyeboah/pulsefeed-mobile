@@ -1,4 +1,4 @@
-ve-0.81.5-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactnative.dev/)
+for-the-badge&logo=react&logoColor=black)](https://reactnative.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![FlashList](https://img.shields.io/badge/@shopify/flash--list-v2.3-95BF47?style=for-the-badge)](https://shopify.github.io/flash-list/)
 [![Zustand](https://img.shields.io/badge/Zustand-v5-4338CA?style=for-the-badge)](https://github.com/pmndrs/zustand)
