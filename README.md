@@ -1,4 +1,4 @@
- mobile feed teams at **Meta (
+teams at **Meta (
 │                                                                        │
 │  [ UI Layer: 120 FPS FlashList v2 + Aspect-Rat
 │          │ re-ranked feed                    │ scroll velocity (Δy/Δt) │
