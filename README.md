@@ -1,5 +1,4 @@
-      [ Predictive Image Prefetcher ]   │
-│    • Real-time topic affinity          • Dynamic lookahead win│    • Explainable match badges          • Bounded LRU cache (80 items)  │
+ Dynamic lookahead win│    • Explainable match badges          • Bounded LRU cache (80 items)  │
 │          ▲                        │
 │  [ Multi-Source Ingestion Pipeline ] [ Viewport Telemetry Engine ]     │
 │    • Live Hacker News (Algolia API)    • ≥50% visible viewport tracker │
