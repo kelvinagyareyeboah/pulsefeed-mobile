@@ -1,4 +1,4 @@
-ist v2 + Aspect-Rat
+
 │          │ re-ranked feed                    │ scroll velocity (Δy/Δt) │
 │          │                                   ▼                         │
 │  [ On-Device Edge Re-Ranking ]       [ Predictive Image Prefetcher ]   │
