@@ -1,4 +1,4 @@
-Throughple Content Feed Engine with 120 FPS List Virtualization, Cellular-Optimized Telemetry Outbox, and On-Device Edge Re-Ranking.**
+nt Feed Engine with 120 FPS List Virtualization, Cellular-Optimized Telemetry Outbox, and On-Device Edge Re-Ranking.**
 
 [![Expo](https://img.shields.io/badge/Expo-SDK_54-000000?style=for-the-badge&logo=expo&logoColor=white)](https://expo.dev/)
 [![React Native](https://img.shields.io/badge/React_Native-0.81.5-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactnative.dev/)
