@@ -1,4 +1,4 @@
-# PulseFeed ⚡
+
 
 > **High-Throughput Mobile Content Feed Engine with 120 FPS List Virtualization, Cellular-Optimized Telemetry Outbox, and On-Device Edge Re-Ranking.**
 
