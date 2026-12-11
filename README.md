@@ -3,9 +3,7 @@
 [![Tests](https://img.shields.io/badge/Tests-Passing_100%25-10B981?sty
 
 ## 🏛️ System Architecture
-PulseFeed is engineeredl-woretry challenges encountere mobile feed teams at **Meta (Instagram/FB Feed)**, **Byte
-│                        PulseFeed Client Engine                         │
-├────────────────────────────────────────────────────────────────────────┤
+PulseFeed is engineeredl-woretry challenges encountere mobile feed teams at **Meta (Instagram/FB Feed)├────────────────────────────────────────────────────────────────────────┤
 │                                                                        │
 │  [ UI Layer: 120 FPS FlashList v2 + Aspect-Ratio Bound Cells ]         │
 │          ▲                                   │                         │
