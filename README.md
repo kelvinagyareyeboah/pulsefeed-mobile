@@ -2,7 +2,7 @@ io/badge/Zustand-v5-4338CA?style=for-the-badge)](https://github.com/pmndrs/zusta
 [![Tests](https://img.shields.io/badge/Tests-Passing_100%25-10B981?sty
 
 ## 🏛️ System Architecture
-PulseFeed is engineeredl-woretry challenges encountere mobile feed teams at **Meta (Instagram/FB Feed)├────────────────────────────────────────────────────────────────────────┤
+PulseFeed is engineeredl-woretry challenges encountere mobile feed teams at **Meta (
 │                                                                        │
 │  [ UI Layer: 120 FPS FlashList v2 + Aspect-Ratio Bound Cells ]         │
 │          ▲                                   │                         │
