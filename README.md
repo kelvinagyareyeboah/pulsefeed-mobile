@@ -7,10 +7,8 @@ PulseFeed is engineeredl-woretry challenges encountere mobile feed teams at **Me
 │          │ re-ranked feed                    │ scroll velocity (Δy/Δt) │
 │          │                                   ▼                         │
 │  [ On-Device Edge Re-Ranking ]       [ Predictive Image Prefetcher ]   │
-│    • Real-time topic affinity          • Dynamic lookahead window      │
-│    • Dwell-weighted scoring            • Image.prefetch() background   │
-│    • Explainable match badges          • Bounded LRU cache (80 items)  │
-│          ▲                                   │                         │
+│    • Real-time topic affinity          • Dynamic lookahead win│    • Explainable match badges          • Bounded LRU cache (80 items)  │
+│          ▲                                   │              
 │          │                                   ▼                         │
 │  [ Multi-Source Ingestion Pipeline ] [ Viewport Telemetry Engine ]     │
 │    • Live Hacker News (Algolia API)    • ≥50% visible viewport tracker │
