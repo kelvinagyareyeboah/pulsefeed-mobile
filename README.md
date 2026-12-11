@@ -1,5 +1,4 @@
-_100%25
-Architecture
+e
 PulseFeed is engineeredl-woretry challenges encountere mobile feed teams at **Meta (
 │                                                                        │
 │  [ UI Layer: 120 FPS FlashList v2 + Aspect-Rat
