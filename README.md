@@ -1,5 +1,4 @@
 
-| Tab | Capab
 
 pulsefeed│   │   ├── _layout.tsx         # T(Pulse, Explore, Sa│   │   ├── explore.tsx         # Channel discovery & trending hashtag rankings
 │   │   └── saved.tsx           # Offline reading archive with read/unread filters
