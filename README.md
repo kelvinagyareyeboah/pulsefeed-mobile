@@ -1,4 +1,4 @@
-*: Uses `@shopify/flash-list` v2 to recycle native host views without allocating or destroying backing view trees, ensuring a constant-time memory profile.
+list` v2 to recycle native host views without allocating or destroying backing view trees, ensuring a constant-time memory profile.
 - **Zero Cumulative Layout Shift (CLS)**: Cards reserve layout aspect ratios before image decoding, completely preventing jarring content jumps during fast flin- **The Solution**: An in-app outbox queue that batches impression payloads and flushes over TLS:
   - When queue threshold reaches $\ge 6$ events.
   - On a 12-second heartbeat interval.
