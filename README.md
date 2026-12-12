@@ -1,8 +1,7 @@
 
   - When queue threshold reaches $\  - When the app transitions to background (`AppState`).
-- **Resilience**: Backed by `AsyncStorage` to survive app terminations, with exponential backoff and jitter on packet failure. Computes live ### 5. On-Device Edge Recommendation- **Edge Re-Ranking Model- **Stale-While-Revalidate (SWR)**: Delivers sub-millisecond initial boots from local disk cache while fetching live deltas in the background (---
-
-## 🎮 Mobile Systems Dev HUD
+- **Resilience**: Backed by `AsyncStorage` to survive app terminations, with exponential backoff and jitter on packet failure. Computes live ### 5. On-Device Edge Recommendation- **Edge Re-Ranking Model- **Stale-While-Revalidate (SWR)**: Delivers sub-millisecond initial boots from local disk cache while fetching live deltas in the back
+## 🎮 Mobile Sys
 
 PulseFeed includes an interactive, multi-tab diagnostic console embedded directly into the UI:
 
