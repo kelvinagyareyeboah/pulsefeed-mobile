@@ -1,8 +1,7 @@
 list` v2 to recycle native host views without allocating or destroying backing view trees, ensuring a constant-time memory profile.
 - **Zero Cumulative Layout Shift (CLS)**: Cards reserve layout aspect ratios before image decoding, completely preventing jarring content jumps during fast flin- **The Solution**: An in-app outbox queue that batches impression pa
   - When queue threshold reaches $\  - When the app transitions to background (`AppState`).
-- **Resilience**: Backed by `AsyncStorage` to survive app terminations, with exponential backoff and jitter on packet failure. Computes live cellular overhead bytes saved
-
+- **Resilience**: Backed by `AsyncStorage` to survive app terminations, with exponential backoff and jitter on packet failure. Computes live cellular 
 ### 4. Predictive Prefetcher & Scroll Velocity Profiler
 - **Velocity Tracking**: Calculates client scroll velocity $v = \frac{\Delta y}{\Delta t}\ (\text{px/ms})$ on `onScroll`.
 - **Dynamic Lookahead**: When rapid downward scrolling is detected ($v > 0.8\text{ px/ms}$), the engine calculates upcoming cells 4–8 items ahead and triggers asynchronous `Image.prefetch(url)`.
