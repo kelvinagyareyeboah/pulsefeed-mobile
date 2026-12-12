@@ -1,7 +1,7 @@
 ut Shift (CLS)**: Cards reserve layout aspect ratios before image decoding, completely preventing jarring content jumps during fast flin- **The Solution**: An in-app outbox queue that batches impression pa
   - When queue threshold reaches $\  - When the app transitions to background (`AppState`).
 - **Resilience**: Backed by `AsyncStorage` to survive app terminations, with exponential backoff and jitter on packet failure. Computes live cellular 
-### 4. Predictive Prefetcher & Scroll Velocity Profiler
+### 4. Predictive Prefetcher & Scro
 - **Velocity Tracking**: Calculates client scroll velocity $v = \frac{\Delta y}{\Delta t}\ (\text{px/ms})$ on `onScroll`.
 - **Dynamic Lookahead**: When rapid downward scrolling is detected ($v > 0.8\text{ p calculates u8 items ahead and triggers asynchronous `Image.prefetch(url)`.
 - **LRU Cache Bounds**: Enforces an 80-item bounded cache eviction policy to prevent Out-Of-Memory (OOM) crashes.
