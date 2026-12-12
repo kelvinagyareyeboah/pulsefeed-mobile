@@ -4,9 +4,7 @@
 │   └── _layout.tsx     │   │   ├── TopicPillBar.tsx    # Horizontal categ
 │   │   └── TelemetryHud.tsx    # Multi-tab Mobile Systems diagnostic console
 │   ├── services/
-│   │   ├── feedService.ts          # Unified feed coordinator & search engine
-│   │   ├── liveFeedService.ts      # Live HN & Dev.to ingestion pipeline│   │   ├── telemetryOutboxService.ts # Batched dispatcher with exponential backoff
-│   │   ├── prefetchService.ts      # Velocity profiler & predictive image prefetcher
+│   │   ├── feedService.ts          # Unified feed coordinator & sea│   │   ├── prefetchService.ts      # Velocity profiler & predictive image prefetcher
 │   │   └── recommendationEngine.ts # On-device affinity vector & edge re-ranking
 │   ├── stores/
 │   │   ├── useFeedStore.ts         # Feed pagination, category, & like state
