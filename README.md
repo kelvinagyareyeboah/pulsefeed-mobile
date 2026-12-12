@@ -5,7 +5,7 @@
 ├── src/
 │   ├── components/
 │   │   ├── FeedCard.tsx        # Optimized c l
-│   │   ├── TopicPillBar.tsx    # Horizontal category filter selector
+│   │   ├── TopicPillBar.tsx    # Horizontal categ
 │   │   └── TelemetryHud.tsx    # Multi-tab Mobile Systems diagnostic console
 │   ├── services/
 │   │   ├── feedService.ts          # Unified feed coordinator & search engine
