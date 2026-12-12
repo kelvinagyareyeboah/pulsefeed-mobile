@@ -1,4 +1,4 @@
-e-Revalidate)      • Batched Beacon Outbox Worker  │
+eacon Outbox Worker  │
 │    • Offline seed fallback             • Exponential 
 │                                                                        │
 └───────────────────────────────────────────────────────
