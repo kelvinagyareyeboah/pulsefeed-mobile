@@ -3,7 +3,7 @@ list` v2 to recycle native host views without allocating or destroying backing v
   - When queue threshold reaches $\ge 6$ events.
   - On a 12-second heartbeat interval.
   - When the app transitions to background (`AppState`).
-- **Resilience**: Backed by `AsyncStorage` to survive app terminations, with exponential backoff and jitter on packet failure. Computes live cellular overhead bytes saved in real time.
+- **Resilience**: Backed by `AsyncStorage` to survive app terminations, with exponential backoff and jitter on packet failure. Computes live cellular overhead bytes saved
 
 ### 4. Predictive Prefetcher & Scroll Velocity Profiler
 - **Velocity Tracking**: Calculates client scroll velocity $v = \frac{\Delta y}{\Delta t}\ (\text{px/ms})$ on `onScroll`.
