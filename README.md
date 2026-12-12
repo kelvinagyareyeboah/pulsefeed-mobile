@@ -1,8 +1,6 @@
 e`).
 - **Resilience**: Backed by `AsyncStorage` to survive app terminations, with exponential backoff and jitter on packet failure. Computes live ### 5. On-Device Edge Recommendation- **Edge Re-Ranking Model- **Stale-While-Revalidate (SWR)**: Delivers sub-millisecond initial boots from local disk cache while fetch
-| Tab | Capabilities |
-| :-| **Outbox** | Queue depth, dispatched batches, cellular radio overhead saved (KB), and a **"Simulate Offline Radio"** toggle to test network resilie---
-
+| Tab | Capab
 
 pulsefeed/
 ├── app/
