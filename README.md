@@ -1,7 +1,5 @@
  v2 Cell Recycling**: Uses `@shopify/flash-list` v2 to recycle native host views without allocating or destroying backing view trees, ensuring a constant-time memory profile.
-- **Zero Cumulative Layout Shift (CLS)**: Cards reserve layout aspect ratios before image decoding, completely preventing jarring content jumps during fast fling gestures.
-- **Asynchronous Image Caching**: Powered by `expo-image` with explicit disk and memory cache policies and cross-fade transi- **Sub-Second Viewport Intersection**: Tracks every card with $\ge 50\%$ viewport coverage using high-frequency ca- **The Problem**: Firing individual analytics requests on every scroll event rapidly wakes up the mobile cellular baseband processor, destroying battery life.
-- **The Solution**: An in-app outbox queue that batches impression payloads and flushes over TLS:
+- **Zero Cumulative Layout Shift (CLS)**: Cards reserve layout aspect ratios before image decoding, completely preventing jarring content jumps during fast flin- **The Solution**: An in-app outbox queue that batches impression payloads and flushes over TLS:
   - When queue threshold reaches $\ge 6$ events.
   - On a 12-second heartbeat interval.
   - When the app transitions to background (`AppState`).
