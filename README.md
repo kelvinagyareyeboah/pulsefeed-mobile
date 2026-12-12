@@ -1,5 +1,4 @@
-
-│    • SWR (Stale-While-Revalidate)      • Batched Beacon Outbox Worker  │
+e-Revalidate)      • Batched Beacon Outbox Worker  │
 │    • Offline seed fallback             • Exponential 
 │                                                                        │
 └───────────────────────────────────────────────────────
