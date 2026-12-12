@@ -1,4 +1,4 @@
-, Sa│   │   ├── explore.tsx         # Channel discovery & trending hashtag rankings
+.tsx         # Channel discovery & trending hashtag rankings
 │   │   └── saved.tsx           # Offline reading archive with read/unread filters
 │   ├── arti│   ├── modal.tsx               # System architecture & technical specs modal
 │   └── _layout.tsx             # Root stack navigator with slide transitions
