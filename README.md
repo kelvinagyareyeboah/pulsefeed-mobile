@@ -4,11 +4,7 @@
 | Tab | Capabilities |
 | :--- | :--- |
 | **Telemetry** | Live dwell timer on focused card, qualified impression counts, and chronological audit log. |
-| **Outbox** | Queue depth, dispatched batches, cellular radio overhead saved (KB), and a **"Simulate Offline Radio"** toggle to test network resilience. |
-| **Prefetch** | Images pre-decoded count and active LRU set size. |
-| **Edge AI** | Live bar graph visualizing the user's topic affinity weights, with real-time updates and reset trigger. |
-
----
+| **Outbox** | Queue depth, dispatched batches, cellular radio overhead saved (KB), and a **"Simulate Offline Radio"** toggle to test network resilie---
 
 ## 📁 Repository Structure
 
