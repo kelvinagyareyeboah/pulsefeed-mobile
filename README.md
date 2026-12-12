@@ -1,4 +1,4 @@
- API            • Qualified dwell (≥1.0s)       │
+ dwell (≥1.0s)       │
 │    • SWR (Stale-While-Revalidate)      • Batched Beacon Outbox Worker  │
 │    • Offline seed fallback             • Exponential 
 │                                                                        │
