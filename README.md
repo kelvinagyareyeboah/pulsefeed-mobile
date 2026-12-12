@@ -1,9 +1,7 @@
 : Delivers sub-millisecond initial boots from local disk cache while fetch
 | Tab | Capab
 
-pulsefeed│   │   ├── _layout.tsx         # Tab navigation (Pulse, Explore, Saved)
-│   │   ├── index.tsx           # 120 FPS Feed with FlashList & Velocity Hook
-│   │   ├── explore.tsx         # Channel discovery & trending hashtag rankings
+pulsefeed│   │   ├── _layout.tsx         # Tab navigation (Pulse, Explore, Sa│   │   ├── explore.tsx         # Channel discovery & trending hashtag rankings
 │   │   └── saved.tsx           # Offline reading archive with read/unread filters
 │   ├── article/
 │   │   └── [id].tsx            # Full reader with in-app browser & share sheet
