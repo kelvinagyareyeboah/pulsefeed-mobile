@@ -2,9 +2,7 @@
 │    • SWR (Stale-While-Revalidate)      • Batched Beacon Outbox Worker  │
 │    • Offline seed fallback             • Exponential 
 │                                                                        │
-└────────────────────────────────────────────────────────────────────────┘
-```
-
+└───────────────────────────────────────────────────────
 ---
 
 ## 🚀 Key Engineering Pillars
