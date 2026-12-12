@@ -7,7 +7,7 @@ pulsefeed│   │   ├── _layout.tsx         # Tab navigation (Pulse, Expl
 │   └── _layout.tsx             # Root stack navigator with slide transitions
 ├── src/
 │   ├── components/
-│   │   ├── FeedCard.tsx        # Optimized cell with aspect ratio locking & badges
+│   │   ├── FeedCard.tsx        # Optimized c l
 │   │   ├── TopicPillBar.tsx    # Horizontal category filter selector
 │   │   └── TelemetryHud.tsx    # Multi-tab Mobile Systems diagnostic console
 │   ├── services/
