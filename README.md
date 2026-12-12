@@ -1,4 +1,4 @@
-eacon Outbox Worker  │
+
 │    • Offline seed fallback             • Exponential 
 │                                                                        │
 └───────────────────────────────────────────────────────
