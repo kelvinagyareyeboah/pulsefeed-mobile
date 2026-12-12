@@ -1,8 +1,6 @@
 
   - When queue threshold reaches $\  - When the app transitions to background (`AppState`).
-- **Resilience**: Backed by `AsyncStorage` to survive app terminations, with exponential backoff and jitter on packet failure. Computes live cellular 
-### 4. Predictive Prefetcher- **Dynamic Lookahead**: When rapid downward scrolling is detected ($v > 0.8\text{ p calculates u8 items ahead and triggers asynchronous `Image.prefe
-### 5. On-Device Edge Recommendation- **Edge Re-Ranking Model**:
+- **Resilience**: Backed by `AsyncStorage` to survive app terminations, with exponential backoff and jitter on packet failure. Computes live ### 5. On-Device Edge Recommendation- **Edge Re-Ranking Model**:
   $$\text{Score}(A) = 0.40 \cdot \text{Affinity}(A) + 0.35 \cdot \text{Recency} + 0.25 \cdot \text{Popularity}$$
 - Re-sorts the *For You* feed in real time and attaches explainable match badges (*e.g., "94% Match • High affinity with #AI"*).
 
