@@ -5,9 +5,7 @@
 │   │   └── TelemetryHud.tsx    # Multi-tab Mobile Systems diagnostic console
 │   ├── services/
 │   │   ├── feedService.ts          # Unified feed coordinator & search engine
-│   │   ├── liveFeedService.ts      # Live HN & Dev.to ingestion pipeline + SWR
-│   │   ├── telemetryService.ts     # Viewport visibility & qualified dwell tracker
-│   │   ├── telemetryOutboxService.ts # Batched dispatcher with exponential backoff
+│   │   ├── liveFeedService.ts      # Live HN & Dev.to ingestion pipeline│   │   ├── telemetryOutboxService.ts # Batched dispatcher with exponential backoff
 │   │   ├── prefetchService.ts      # Velocity profiler & predictive image prefetcher
 │   │   └── recommendationEngine.ts # On-device affinity vector & edge re-ranking
 │   ├── stores/
