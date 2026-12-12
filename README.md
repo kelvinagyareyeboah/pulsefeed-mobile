@@ -1,7 +1,7 @@
 cal disk cache while fetch
 | Tab | Capab
 
-pulsefeed│   │   ├── _layout.tsx         # Tab navigation (Pulse, Explore, Sa│   │   ├── explore.tsx         # Channel discovery & trending hashtag rankings
+pulsefeed│   │   ├── _layout.tsx         # T(Pulse, Explore, Sa│   │   ├── explore.tsx         # Channel discovery & trending hashtag rankings
 │   │   └── saved.tsx           # Offline reading archive with read/unread filters
 │   ├── arti│   ├── modal.tsx               # System architecture & technical specs modal
 │   └── _layout.tsx             # Root stack navigator with slide transitions
