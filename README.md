@@ -1,10 +1,6 @@
 
   - When queue threshold reaches $\  - When the app transitions to background (`AppState`).
-- **Resilience**: Backed by `AsyncStorage` to survive app terminations, with exponential backoff and jitter on packet failure. Computes live ### 5. On-Device Edge Recommendation- **Edge Re-Ranking Model- **Stale-While-Revalidate (SWR)**: Delivers sub-millisecond initial boots from local disk cache while fetching
-## 🎮 Mobile Sys
-
-PulseFeed includes an interactive, multi-tab diagnostic console embedded directly into the UI:
-
+- **Resilience**: Backed by `AsyncStorage` to survive app terminations, with exponential backoff and jitter on packet failure. Computes live ### 5. On-Device Edge Recommendation- **Edge Re-Ranking Model- **Stale-While-Revalidate (SWR)**: Delivers sub-millisecond initial boots from local disk cache while fetch
 | Tab | Capabilities |
 | :--- | :--- |
 | **Telemetry** | Live dwell timer on focused card, qualified impression counts, and chronological audit log. |
