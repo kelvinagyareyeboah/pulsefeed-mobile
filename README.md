@@ -1,5 +1,4 @@
-   │
-│    • Live Hacker News (Algolia API)    • ≥50% visible view
+er News (Algolia API)    • ≥50% visible view
 │    • Live Dev.to Public API            • Qualified dwell (≥1.0s)       │
 │    • SWR (Stale-While-Revalidate)      • Batched Beacon Outbox Worker  │
 │    • Offline seed fallback             • Exponential 
