@@ -2,7 +2,7 @@
 - **Zero Cumulative Layout Shift (CLS)**: Cards reserve layout aspect ratios before image decoding, completely preventing jarring content jumps during fast fling gestures.
 - **Asynchronous Image Caching**: Powered by `expo-image` with explicit disk and memory cache policies and cross-fade transitions.
 
-### 2. Viewport Dwell Telemetry & Engagement Science
+### 2. Viewport Dwell Telemetry & 
 - **Sub-Second Viewport Intersection**: Tracks every card with $\ge 50\%$ viewport coverage using high-frequency callbacks.
 - **Qualified Impression Metric**: Classifies views as "Qualified" only when user dwell time reaches $\ge 1.0\text{ second}$ (the exact engagement threshold used by Meta and TikTok algorithmic ranking systems).
 
