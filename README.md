@@ -1,9 +1,8 @@
 
 │   │   └── saved.tsx           # Offline reading archive with read/unread filters
 │   ├── arti│   ├── modal.tsx               # System architecture & technical specs modal
-│   └── _layout.tsx             # Root stack navigator with slide transitions
-├── src/
-│   ├── components/
+│   └── _layout.tsx             # Root stack navigator with slide tran
+│   ├── 
 │   │   ├── FeedCard.tsx        # Optimized c l
 │   │   ├── TopicPillBar.tsx    # Horizontal categ
 │   │   └── TelemetryHud.tsx    # Multi-tab Mobile Systems diagnostic console
