@@ -1,4 +1,4 @@
-al boots from local disk cache while fetch
+cal disk cache while fetch
 | Tab | Capab
 
 pulsefeed│   │   ├── _layout.tsx         # Tab navigation (Pulse, Explore, Sa│   │   ├── explore.tsx         # Channel discovery & trending hashtag rankings
