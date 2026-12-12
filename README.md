@@ -1,5 +1,4 @@
 
-ing Pillars
 
 ### 1. 120 FPS List Virtualization & Heap Optimization
 - **FlashList v2 Cell Recycling**: Uses `@shopify/flash-list` v2 to recycle native host views without allocating or destroying backing view trees, ensuring a constant-time memory profile.
