@@ -3,9 +3,7 @@
 - **Asynchronous Image Caching**: Powered by `expo-image` with explicit disk and memory cache policies and cross-fade transitions.
 
 ### 2. Viewport Dwell Telemetry & 
-- **Sub-Second Viewport Intersection**: Tracks every card with $\ge 50\%$ viewport coverage using high-frequency callbacks.
-- **Qualified Impression Metric**: Classifies views as "Qualified" only when user dwell time reaches $\ge 1.0\text{ second}$ (the exact engagement threshold used by Meta and TikTok algorithmic ranking systems).
-
+- **Sub-Second Viewport Intersection**: Tracks every card with $\ge 50\%$ viewport coverage using high-frequency callb
 ### 3. Cellular-Optimized Beacon Outbox Worker
 - **The Problem**: Firing individual analytics requests on every scroll event rapidly wakes up the mobile cellular baseband processor, destroying battery life.
 - **The Solution**: An in-app outbox queue that batches impression payloads and flushes over TLS:
