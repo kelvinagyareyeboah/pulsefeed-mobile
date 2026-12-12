@@ -1,10 +1,7 @@
 `AsyncStorage`vive app terminations, with exponential backoff and jitter on packet failure. Computes live ### 5. On-Device Edge Recommendation- **Edge Re-Ranking Model- **Stale-While-Revalidate (SWR)**: Delivers sub-millisecond initial boots from local disk cache while fetch
 | Tab | Capab
 
-pulsefeed/
-├── app/
-│   ├── (tabs)/
-│   │   ├── _layout.tsx         # Tab navigation (Pulse, Explore, Saved)
+pulsefeed│   │   ├── _layout.tsx         # Tab navigation (Pulse, Explore, Saved)
 │   │   ├── index.tsx           # 120 FPS Feed with FlashList & Velocity Hook
 │   │   ├── explore.tsx         # Channel discovery & trending hashtag rankings
 │   │   └── saved.tsx           # Offline reading archive with read/unread filters
