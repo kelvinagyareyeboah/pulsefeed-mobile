@@ -3,7 +3,6 @@
 - **Resilience**: Backed by `AsyncStorage` to survive app terminations, with exponential backoff and jitter on packet failure. Computes live cellular 
 ### 4. Predictive Prefetcher- **Dynamic Lookahead**: When rapid downward scrolling is detected ($v > 0.8\text{ p calculates u8 items ahead and triggers asynchronous `Image.prefe
 ### 5. On-Device Edge Recommendation & Re-Ranking
-- **Client Personalization Vector**: Maintains an on-device topic affinity vector $\vec{A}$:
   - Qualified dwell ($\ge 1.0\text{s}$): $+0.7  - Bookmark: $+4.5$
 - **Edge Re-Ranking Model**:
   $$\text{Score}(A) = 0.40 \cdot \text{Affinity}(A) + 0.35 \cdot \text{Recency} + 0.25 \cdot \text{Popularity}$$
