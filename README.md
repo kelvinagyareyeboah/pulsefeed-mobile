@@ -3,7 +3,7 @@ e`).
 | Tab | Capabilities |
 | :-| **Outbox** | Queue depth, dispatched batches, cellular radio overhead saved (KB), and a **"Simulate Offline Radio"** toggle to test network resilie---
 
-## 📁 Repos```
+
 pulsefeed/
 ├── app/
 │   ├── (tabs)/
