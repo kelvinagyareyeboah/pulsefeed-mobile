@@ -1,5 +1,4 @@
-
-│    • Offline seed fallback             • Exponential 
+lback             • Exponential 
 │                                                                        │
 └───────────────────────────────────────────────────────
 ---
