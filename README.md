@@ -1,4 +1,4 @@
- terminations, with exponential backoff and jitter on packet failure. Computes live ### 5. On-Device Edge Recommendation- **Edge Re-Ranking Model- **Stale-While-Revalidate (SWR)**: Delivers sub-millisecond initial boots from local disk cache while fetch
+: Delivers sub-millisecond initial boots from local disk cache while fetch
 | Tab | Capab
 
 pulsefeed│   │   ├── _layout.tsx         # Tab navigation (Pulse, Explore, Saved)
