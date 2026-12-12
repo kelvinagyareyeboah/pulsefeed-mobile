@@ -1,7 +1,4 @@
-
-
-### 1. 120 FPS List Virtualization & Heap Optimization
-- **FlashList v2 Cell Recycling**: Uses `@shopify/flash-list` v2 to recycle native host views without allocating or destroying backing view trees, ensuring a constant-time memory profile.
+ v2 Cell Recycling**: Uses `@shopify/flash-list` v2 to recycle native host views without allocating or destroying backing view trees, ensuring a constant-time memory profile.
 - **Zero Cumulative Layout Shift (CLS)**: Cards reserve layout aspect ratios before image decoding, completely preventing jarring content jumps during fast fling gestures.
 - **Asynchronous Image Caching**: Powered by `expo-image` with explicit disk and memory cache policies and cross-fade transitions.
 
