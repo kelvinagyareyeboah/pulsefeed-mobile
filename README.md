@@ -3,9 +3,7 @@ ut Shift (CLS)**: Cards reserve layout aspect ratios before image decoding, comp
 - **Resilience**: Backed by `AsyncStorage` to survive app terminations, with exponential backoff and jitter on packet failure. Computes live cellular 
 ### 4. Predictive Prefetcher & Scro
 - **Velocity Tracking**: Calculates client scroll velocity $v = \frac{\Delta y}{\Delta t}\ (\text{px/ms})$ on `onScroll`.
-- **Dynamic Lookahead**: When rapid downward scrolling is detected ($v > 0.8\text{ p calculates u8 items ahead and triggers asynchronous `Image.prefetch(url)`.
-- **LRU Cache Bounds**: Enforces an 80-item bounded cache eviction policy to prevent Out-Of-Memory (OOM) crashes.
-
+- **Dynamic Lookahead**: When rapid downward scrolling is detected ($v > 0.8\text{ p calculates u8 items ahead and triggers asynchronous `Image.prefe
 ### 5. On-Device Edge Recommendation & Re-Ranking
 - **Client Personalization Vector**: Maintains an on-device topic affinity vector $\vec{A}$:
   - Qualified dwell ($\ge 1.0\text{s}$): $+0.75/\text{s}$
