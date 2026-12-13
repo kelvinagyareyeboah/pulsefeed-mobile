@@ -1,7 +1,6 @@
 y profiler & prge pre│   ├── stores/
 │   │  
 │       └─
-### Pr
 ### Installat
 
 1. Clone the repository:   git clone https://github.com/kelvinagyareyeboah/pulsefeed-mobile.git
