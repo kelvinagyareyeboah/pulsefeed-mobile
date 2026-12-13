@@ -3,7 +3,7 @@
 │   ├── services/
 │   │   ├── feedService.ts          # Unified feed coordinator & sea│   │   ├── prefetchService.ts      # Velocity profiler & predictive image pre│   ├── stores/
 │   │   ├── useFeedStore.ts         # Feed pagination, catego│   └── types/
-│       └── index.ts            # Strict domain, outbox, telemetry, & affinity models
+│       └── index.ts            # Strict domain, , & affinity models
 ├── scripts/
 │   └── test-systems.js         # Automated verification suite for mobile systems
 └── package.json
