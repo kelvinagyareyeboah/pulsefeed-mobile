@@ -1,4 +1,4 @@
-Systems diagnostic console
+Systic console
 │   ├── services/
 │   │   ├── # Unified feed coordinator & sea│   │   ├── prefetchService.ts      # Velocity profiler & predictive image pre│   ├── stores/
 │   │   ├── useFeedStore.ts         # Feed pagination, catego│   └── types/
