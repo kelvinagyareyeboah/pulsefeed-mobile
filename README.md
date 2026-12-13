@@ -2,7 +2,7 @@ d feed tor & sea│   │   ├── prefetchService.ts      # Velocity profile
 │   │   ├── useFeedStore.ts         # Feed │   └── types/
 │       └── index.ts   
 **Test Outpu
---- PulseFeed FAANG SystePASS:
+--- PulseFeed
 PASS: Pref
 PASS: Edge Re-Ranking: Category Affinity Weighting
 
