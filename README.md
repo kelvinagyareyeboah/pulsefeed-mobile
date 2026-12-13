@@ -2,8 +2,7 @@ y profiler & prge pre│   ├── stores/
 │   │   ├── useF
 │       └── index.ts 
 PA
-### Prerequisites
-
+### Pr
 ### Installation & Run
 
 1. Clone the repository:
