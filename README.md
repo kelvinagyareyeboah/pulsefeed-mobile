@@ -3,7 +3,7 @@ d feed tor & sea│   │   ├── prefetchService.ts      # Velocity profile
 │       └── index.ts   
 **Test Outpu
 --- PulseFeed FAANG SystePASS:
-PASS: Prefetch Engine
+PASS: Pref
 PASS: Edge Re-Ranking: Category Affinity Weighting
 PASS: Live Inge
 
