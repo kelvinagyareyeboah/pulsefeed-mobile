@@ -3,9 +3,7 @@
 │   ├── services/
 │   │   ├── # Unified feed coordinator & sea│   │   ├── prefetchService.ts      # Velocity profiler & predictive image pre│   ├── stores/
 │   │   ├── useFeedStore.ts         # Feed pagination, catego│   └── types/
-│       └── index.ts            # Strict d
-│   └── test-systems.js         # Automated verification sui
-
+│       └── index.ts            # St
 Run the automated systems verification suite:
 
 ```bash
