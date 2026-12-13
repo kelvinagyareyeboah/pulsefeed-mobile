@@ -1,4 +1,4 @@
-hService.ts      # Velocity profiler & prge pre│   ├── stores/
+   # Velocity profiler & prge pre│   ├── stores/
 │   │   ├── useF
 │       └── index.ts 
 PASS: Edge Re-Ranking: npx tsc --noEmit
