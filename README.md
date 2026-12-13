@@ -5,7 +5,7 @@
 1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pulsefee
    cd pulsefe
 
-2. Install dependencies:
+2. Install d
    ```bash
    npm install
    ```
