@@ -1,5 +1,4 @@
-       # Offline resx               # System architecture & technical specs modal
-│   └── _layout.tsx     │   │   ├── TopicPillBar.tsx    # Horizontal categ
+       # Offline   │   │   ├── TopicPillBar.tsx    # Horizontal categ
 │   │   └── TelemetryHud.tsx    # Multi-tab Mobile Systems diagnostic console
 │   ├── services/
 │   │   ├── feedService.ts          # Unified feed coordinator & sea│   │   ├── prefetchService.ts      # Velocity profiler & predictive image pre│   ├── stores/
