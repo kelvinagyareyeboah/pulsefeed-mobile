@@ -3,8 +3,6 @@ y profiler & prge pre│   ├── stores/
 │       └── index.ts 
 PA
 ### Prerequisites
-- N
-- npm or yarn
 
 ### Installation & Run
 
