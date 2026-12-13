@@ -2,10 +2,7 @@ Systic console
 │   ├── services/
 │   │   ├── # Unified feed coordinator & sea│   │   ├── prefetchService.ts      # Velocity profiler & prge pre│   ├── stores/
 │   │   ├── useFeedStore.ts         # Feed │   └── types/
-│       └── index.ts     
-npm test
-```
-
+│       └── index.ts   
 **Test Output:**
 ```
 --- PulseFeed FAANG Systems Test Suite ---
