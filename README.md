@@ -2,10 +2,7 @@
 │ 
 ### Insta
 1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pulsefee
-   cd pulsefe
-
-2. I
-   ```
+   cd pul
 
 3. Start the Exp
    ```bash
