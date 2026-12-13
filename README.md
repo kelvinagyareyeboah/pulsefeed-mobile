@@ -2,7 +2,7 @@ y profiler & prge pre│   ├── stores/
 │   │   ├── useF
 │       └─
 ### Pr
-### Installation & Run
+### Installat
 
 1. Clone the repository:
    ```bash
