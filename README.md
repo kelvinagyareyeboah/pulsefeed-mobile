@@ -1,5 +1,4 @@
-
-│   │   └── saved.tsx           # Offline reading archive with read/unread filters
+       # Offline reading archive with read/unread filters
 │   ├── arti│   ├── modal.tsx               # System architecture & technical specs modal
 │   └── _layout.tsx     │   │   ├── TopicPillBar.tsx    # Horizontal categ
 │   │   └── TelemetryHud.tsx    # Multi-tab Mobile Systems diagnostic console
