@@ -1,4 +1,4 @@
-y profiler & prge pre│   ├── stores/
+y profilee pre│   ├── stores/
 │   │  
 │       └─
 ### Insta
