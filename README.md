@@ -2,9 +2,7 @@
 │ 
 ### Insta
 1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pulsef
-   npx expo start
-   ```
-
+   npx expo 
 - Press `w` to run in Web Browser.
 - Press `a` to run in Android Emulator (or scan QR code with Expo Go).
 - Press `i` to run in iOS Simulator.
