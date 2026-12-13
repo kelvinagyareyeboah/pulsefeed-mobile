@@ -1,8 +1,7 @@
  sea│   │   ├── prefetchService.ts      # Velocity profiler & prge pre│   ├── stores/
 │   │   ├── useF
 │       └── index.ts 
-PASS: Edge Re-Ranking: Category Affinity Weighting
-
+PASS: Edge Re-Ranking: Catego
 All FAANG m
 
 Verify strict TypeScript comp
