@@ -5,7 +5,7 @@
 │   │   ├── useFeedStore.ts         # Feed pagination, catego│   └── types/
 │       └── index.ts            # Strict domain, , & aff
 │   └── test-systems.js         # Automated verification suite for mobil
-## 🧪 Testing & Verification
+## 🧪 T
 
 Run the automated systems verification suite:
 
