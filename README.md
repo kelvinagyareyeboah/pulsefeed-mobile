@@ -4,9 +4,8 @@
 1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pulsef
    npx expo 
 - Press `w` to run in We
-- Press `a` to run in Android Emulator
-
-## 💼 Resume Highlights
+- Press `a` to run in Andr
+## 💼 Re
 
 You can use these talking points directly on your resume or in technical interviews:
 
