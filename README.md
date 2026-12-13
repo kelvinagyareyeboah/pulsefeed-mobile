@@ -10,8 +10,7 @@ PASS: Live Ingestion: SWR Cache TTL expiration
 All FAANG mobile system unit tests executed successfully!
 ```
 
-Verify strict TypeScript compilation:
-```bash
+Verify strict TypeScript comp
 npx tsc --noEmit
 # Exit code: 0 (Zero errors)
 ```
