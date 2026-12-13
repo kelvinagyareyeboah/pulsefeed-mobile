@@ -4,7 +4,7 @@
 1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pulsefee
    cd pul
 
-3. Start the Exp
+
    ```bash
    npx expo start
    ```
