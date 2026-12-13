@@ -1,9 +1,8 @@
 y profiler & prge pre│   ├── stores/
 │   │  
 │       └─
-### Installat
-
-1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pulsefeed-mobile.git
+### Insta
+1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pulsefee
    cd pulsefeed-mobile
    ```
 
