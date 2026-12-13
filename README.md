@@ -1,7 +1,7 @@
 y profiler & prge pre│   ├── stores/
 │   │   ├── useF
 │       └── index.ts 
-PASS: Edge Re-
+PA
 ### Prerequisites
 - N
 - npm or yarn
