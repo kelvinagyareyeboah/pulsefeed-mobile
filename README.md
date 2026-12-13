@@ -4,8 +4,7 @@
 1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pulsefee
    cd pulsefe
 
-2. Install d
-   ```bash
+2. In
    npm install
    ```
 
