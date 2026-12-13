@@ -3,7 +3,7 @@ y profiler & prge pre│   ├── stores/
 │       └── index.ts 
 PASS: Edge Re-
 ### Prerequisites
-- Node.js (v18+)
+- N
 - npm or yarn
 
 ### Installation & Run
