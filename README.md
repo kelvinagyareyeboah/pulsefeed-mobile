@@ -4,8 +4,7 @@
 │   │   ├── # Unified feed coordinator & sea│   │   ├── prefetchService.ts      # Velocity profiler & predictive image pre│   ├── stores/
 │   │   ├── useFeedStore.ts         # Feed pagination, catego│   └── types/
 │       └── index.ts            # Strict domain, , & aff
-│   └── test-systems.js         # Automated verification suite for mobil
-## 🧪 T
+│   └── test-systems.js         # Automated verification sui
 
 Run the automated systems verification suite:
 
