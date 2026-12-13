@@ -1,7 +1,6 @@
 y profiler & prge pre│   ├── stores/
 │   │   ├── useF
-│       └── index.ts 
-PA
+│       └─
 ### Pr
 ### Installation & Run
 
