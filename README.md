@@ -1,5 +1,4 @@
-
-│   │   ├── # Unified feed coordinator & sea│   │   ├── prefetchService.ts      # Velocity profiler & prge pre│   ├── stores/
+d feed coordinator & sea│   │   ├── prefetchService.ts      # Velocity profiler & prge pre│   ├── stores/
 │   │   ├── useFeedStore.ts         # Feed │   └── types/
 │       └── index.ts   
 **Test Output:**
