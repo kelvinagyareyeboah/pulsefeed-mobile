@@ -8,7 +8,7 @@
    npm install
    ```
 
-3. Start the Expo development server:
+3. Start the Exp
    ```bash
    npx expo start
    ```
