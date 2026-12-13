@@ -5,8 +5,7 @@
    npx expo 
 - Press `w` to run in 
 
-You can use these talking points directly on your resume or in technical interviews:
-
+You can use these talking points directly on your resume or in technical in
 - **High-Throughput Mobile Feed Engine**: Engineered antent feed achieving consistent 120 FPS scrolling using `@shopify/flash-list` cell recycling and bounded heap allocation.
 - **Predictive Image Prefetcher**: Built a client scroll velocity profiler ($v = \frac{\Delta y}{\Delta t}$) that triggers lookahead image pre-decoding via `expo-image`, eliminating blank card render latency.
 - **Batched Telemetry Outbox Worker**: Designed a radio-optimized mobile analytics dispatcher that queues viewport impression events and flushes batched TLS beacons with exponential backoff and offline persistence.
