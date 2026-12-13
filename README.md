@@ -1,5 +1,5 @@
 d feed tor & sea│   │   ├── prefetchService.ts      # Velocity profiler & prge pre│   ├── stores/
-│   │   ├── useFeedStore.ts         # Feed │   └── types/
+│   │   ├── useFeedStore.ts         # Feed │   └
 │       └── index.ts 
 PASS: Edge Re-Ranking: Category Affinity Weighting
 
