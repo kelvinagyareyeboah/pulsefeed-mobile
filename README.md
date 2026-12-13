@@ -1,5 +1,5 @@
 
-│   │   └── TelemetryHud.tsx    # Multi-tab Mobile Systems diagnostic console
+│   │   └── Telemd.tsx    # Multi-tab Mobile Systems diagnostic console
 │   ├── services/
 │   │   ├── # Unified feed coordinator & sea│   │   ├── prefetchService.ts      # Velocity profiler & predictive image pre│   ├── stores/
 │   │   ├── useFeedStore.ts         # Feed pagination, catego│   └── types/
