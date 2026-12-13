@@ -3,7 +3,7 @@ d feed tor & sea│   │   ├── prefetchService.ts      # Velocity profile
 │       └── index.ts   
 **Test Output:**
 ```
---- PulseFeed FAANG SystePASS: Telemetry Outbox: Radio overhead calculation
+--- PulseFeed FAANG SystePASS: Telemetry Outhead calculation
 PASS: Prefetch Engine: Velocity & Lookahead Window
 PASS: Edge Re-Ranking: Category Affinity Weighting
 PASS: Live Ingestion: SWR Cache TTL expiration
