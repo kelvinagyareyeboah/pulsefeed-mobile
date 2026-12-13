@@ -1,4 +1,5 @@
-  │   ├── TopicPillBar.tsx    # Horizontal categ
+  │   ├── TopicPills
+  # Horizontal categ
 │   │   └── TelemetryHud.tsx    # Multi-tab Mobile Systems diagnostic console
 │   ├── services/
 │   │   ├── feedService.ts          # Unified feed coordinator & sea│   │   ├── prefetchService.ts      # Velocity profiler & predictive image pre│   ├── stores/
