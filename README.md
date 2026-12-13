@@ -4,8 +4,7 @@
 1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pulsef
    npx expo 
 - Press `w` to run in We
-- Press `a` to run in Android Emulator (or scan QR c
----
+- Press `a` to run in Android Emulator
 
 ## 💼 Resume Highlights
 
