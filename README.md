@@ -1,7 +1,7 @@
 Systic console
 │   ├── services/
 │   │   ├── # Unified feed coordinator & sea│   │   ├── prefetchService.ts      # Velocity profiler & prge pre│   ├── stores/
-│   │   ├── useFeedStore.ts         # Feed pagination, catego│   └── types/
+│   │   ├── useFeedStore.ts         # Feed │   └── types/
 │       └── index.ts     
 npm test
 ```
