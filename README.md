@@ -5,9 +5,7 @@ Systic console
 │       └── index.ts   
 **Test Output:**
 ```
---- PulseFeed FAANG Systems Test Suite ---
-
-PASS: Telemetry Outbox: Radio overhead calculation
+--- PulseFeed FAANG SystePASS: Telemetry Outbox: Radio overhead calculation
 PASS: Prefetch Engine: Velocity & Lookahead Window
 PASS: Edge Re-Ranking: Category Affinity Weighting
 PASS: Live Ingestion: SWR Cache TTL expiration
