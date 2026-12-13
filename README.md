@@ -4,8 +4,7 @@
 1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pulsefee
    cd pulsefe
 
-2. In
-   npm install
+2. I
    ```
 
 3. Start the Exp
