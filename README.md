@@ -1,4 +1,4 @@
-y re│   ├── stores/
+ores/
 │   │  
 │       └─
 ### Insta
