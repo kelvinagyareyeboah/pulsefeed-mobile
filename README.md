@@ -3,8 +3,7 @@
 │       └─
 ### Insta
 1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pulsefee
-   cd pulsefeed-mobile
-   ```
+   cd pulsefe
 
 2. Install dependencies:
    ```bash
