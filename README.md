@@ -7,7 +7,6 @@ PASS: Edge Re-Ranking: npx tsc --noEmit
 
 ---
 
-## 🛠️ Quickstart
 
 ### Prerequisites
 - Node.js (v18+)
