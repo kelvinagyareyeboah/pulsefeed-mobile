@@ -1,6 +1,6 @@
 Systic console
 │   ├── services/
-│   │   ├── # Unified feed coordinator & sea│   │   ├── prefetchService.ts      # Velocity profiler & predictive image pre│   ├── stores/
+│   │   ├── # Unified feed coordinator & sea│   │   ├── prefetchService.ts      # Velocity profiler & prge pre│   ├── stores/
 │   │   ├── useFeedStore.ts         # Feed pagination, catego│   └── types/
 │       └── index.ts           
 ```bash
