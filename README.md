@@ -1,6 +1,5 @@
 
-│   │  
-│       └─
+│ 
 ### Insta
 1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pulsefee
    cd pulsefe
