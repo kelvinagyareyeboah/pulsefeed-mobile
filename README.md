@@ -1,10 +1,7 @@
 hService.ts      # Velocity profiler & prge pre│   ├── stores/
 │   │   ├── useF
 │       └── index.ts 
-PASS: Edge Re-Ranking: Cate
-
-Verify strict TypeScript comp
-npx tsc --noEmit
+PASS: Edge Re-Ranking: npx tsc --noEmit
 # Exit code: 0 (Zero errors)
 ```
 
