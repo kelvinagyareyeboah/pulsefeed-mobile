@@ -3,7 +3,7 @@ y profiler & prge pre│   ├── stores/
 │       └─
 ### Installat
 
-1. Clone the repository:   git clone https://github.com/kelvinagyareyeboah/pulsefeed-mobile.git
+1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pulsefeed-mobile.git
    cd pulsefeed-mobile
    ```
 
