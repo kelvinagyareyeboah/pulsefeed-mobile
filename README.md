@@ -1,7 +1,8 @@
   git clonethub.com/kelvinag
 - Press 
 
-You can use these talking points directly on your resume or 
+You can use these talking points directly on your
+
 - **High-Throughput Mobile Feed Engine**: Engineered antent feed achieving consiscrolliny/flash-list` cell recyclid
 - **Predictive Image Prefetcher* client scroll velocity p
 - **Batched Telemetry Outbox Worker**: Design mobile  queues v and flushes batched TLS beacons with exponentind offline persistence.
