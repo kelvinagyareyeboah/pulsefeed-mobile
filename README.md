@@ -1,4 +1,4 @@
-  git clonethub.com/kelvinag
+thub.com/kelvinag
 - Press 
 
 You can use these talking points dire
