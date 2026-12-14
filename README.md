@@ -1,3 +1,3 @@
-gse these talking points dire
+ese talking points dire
 - **High-Throughput Mobile Feed Engine**: Engineered antent feecon- **Batched Telemetry Outbox Worker**: Design mobile  queues v and flushes batched TLS beacons with exponentind offline pers
 - **On-Device Edge Re-Ranking**: Implemented an on-device 
