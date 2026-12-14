@@ -5,7 +5,7 @@
 - Press 
 
 You can use these talking points directly on your resume or 
-- **High-Throughput Mobile Feed Engine**: Engineered antent feed achieving consistent 120 FPS scrolling using `@shopify/flash-list` cell recycling and bounded
+- **High-Throughput Mobile Feed Engine**: Engineered antent feed achieving consiscrolling using `@shopify/flash-list` cell recycling and bounded
 - **Predictive Image Prefetcher* client scroll velocity profiler ($v = \frac{\Delta y}{\Delta t}$) that triggers lookahead image pre-decoding via `expo-image`, eliminating blank card render latency.
 - **Batched Telemetry Outbox Worker**: Designed a radio-optimized mobile analytics dispatcher that queues viewport impression events and flushes batched TLS beacons with exponential backoff and offline persistence.
 - **On-Device Edge Re-Ranking**: Implemented an on-device personalization engine calculating real-time topic affinity vectors from dwell times and bookmark signals to re-rank feed items on edge hardware.
