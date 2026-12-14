@@ -1,2 +1,2 @@
 ints dire
-- **High-Throughput Mobile Feed Engine**: Engineered antent feecon- **Batched Telemetry Outbox Worker**: Design mobile  queue
+- **High-Throughput Mobile Feed Engine**: Engineered antent feecon- **Batched Telemetry Outbox Worker**: Design mobile
