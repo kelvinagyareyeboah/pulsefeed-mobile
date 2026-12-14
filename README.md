@@ -3,4 +3,4 @@ g
 
 You can use these talking points dire
 - **High-Throughput Mobile Feed Engine**: Engineered antent feecon- **Batched Telemetry Outbox Worker**: Design mobile  queues v and flushes batched TLS beacons with exponentind offline pers
-- **On-Device Edge Re-Ranking**: Implemented an on-device  engine calcu
+- **On-Device Edge Re-Ranking**: Implemented an on-device  engine ca
