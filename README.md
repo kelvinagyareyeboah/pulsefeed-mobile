@@ -2,7 +2,7 @@
 │ 
 ### Insta
 1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pu
-- Press `w` to run in 
+- Press 
 
 You can use these talking points directly on your resume or 
 - **High-Throughput Mobile Feed Engine**: Engineered antent feed achieving consistent 120 FPS scrolling using `@shopify/flash-list` cell recycling and bounded
