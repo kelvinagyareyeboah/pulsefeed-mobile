@@ -1,8 +1,7 @@
 
 │ 
 ### Insta
-1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pulsef
-   npx expo 
+1. Clone the repository:   git clonethub.com/kelvinagyareyeboah/pu
 - Press `w` to run in 
 
 You can use these talking points directly on your resume or 
