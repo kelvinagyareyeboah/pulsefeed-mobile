@@ -1,7 +1,4 @@
-
-│ 
-### Insta
-1. Clone the repository:   git clonethub.com/kelvinag
+repository:   git clonethub.com/kelvinag
 - Press 
 
 You can use these talking points directly on your resume or 
