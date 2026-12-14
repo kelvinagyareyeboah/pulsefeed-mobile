@@ -1,8 +1,7 @@
   git clonethub.com/kelvinag
 - Press 
 
-You can use these talking points directly on your
-
+You can use these talking points dire
 - **High-Throughput Mobile Feed Engine**: Engineered antent feed achieving consisc
 - **Predictive Image Prefetcher* client scroll velocity p
 - **Batched Telemetry Outbox Worker**: Design mobile  queues v and flushes batched TLS beacons with exponentind offline persistence.
