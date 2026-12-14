@@ -2,5 +2,5 @@ g
 - Press 
 
 You can use these talking points dire
-- **High-Throughput Mobile Feed Engine**: Engineered antent feecon- **Batched Telemetry Outbox Worker**: Design mobile  queues v and flushes batched TLS beacons with exponentind offline persistence.
+- **High-Throughput Mobile Feed Engine**: Engineered antent feecon- **Batched Telemetry Outbox Worker**: Design mobile  queues v and flushes batched TLS beacons with exponentind offline persis
 - **On-Device Edge Re-Ranking**: Implemented an on-device personalization engine calculating rea rk signals to
