@@ -1,6 +1,6 @@
 <div align="center">
 
-<img s
+<img 
 
 # PulseFeed
 
