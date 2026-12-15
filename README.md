@@ -2,7 +2,7 @@
 
 <img src="docs/banner.png" alt="PulseFeed" width="100%" />
 
-# ⚡ PulseFeed
+# PulseFeed
 
 **A mobile content feed engine built to explore how large-scale feeds handle scrolling, telemetry, and personalization.**
 
