@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/b
+<img src="docs/
 # PulseFeed
 
 **A mobile content feed engine built to explore how large-scale feeds handle scrolling, telemetry, and personalization.**
