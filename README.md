@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.png" alt="PulseFeed" width=
+<img src="docs/banner.png" alt="PulseFeed" width
 
 # PulseFeed
 
