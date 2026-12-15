@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.png" alt="PulseFee
+<img src="docs/banner.png" alt="PulseFe
 # PulseFeed
 
 **A mobile content feed engine built to explore how large-scale feeds handle scrolling, telemetry, and personalization.**
